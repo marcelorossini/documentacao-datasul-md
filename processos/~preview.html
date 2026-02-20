@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>html, body { background: #fff; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.6; padding: 24px; max-width: 900px; margin: 0 auto; color: #333; }
+h1 { font-size: 1.75rem; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+h2, h3 { margin-top: 1.25em; }
+img { max-width: 100%; height: auto; }
+code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+pre { background: #f4f4f4; padding: 12px; overflow-x: auto; border-radius: 4px; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #f5f5f5; }
+a { color: #0066cc; }
+blockquote { border-left: 4px solid #ddd; margin: 0; padding-left: 16px; color: #666; }</style>
+</head>
+<body><h1 id="cross-segmentos-linha-datasul-mcc-geracao-de-ordens-de-compras-pelo-planejamento-vinculadas-contratos-de-programacao">Cross Segmentos - Linha Datasul - MCC - Geração de ordens de compras pelo Planejamento vinculadas contratos de programação</h1>
+<p>31 de janeiro de 2023 às 17:20</p>
+<p><strong><img src="./imagens/ce8c6c392f82944c.png" alt="time.png" /></strong> Tempo aproximado para leitura**:<strong>00:01:06 min</strong> _
+**
+**_<strong>Dúvida</strong>
+Como gerar ordens de compras vinculadas a contratos de programação pelo módulo de <strong>Planejamento</strong>?</p>
+<p><strong>Ambiente</strong>
+**Cross Segmentos - TOTVS Backoffice (Linha Datasul) – Compras (MCC) – Todas as Versões</p>
+<p><strong>Solução
+** Para que as ordens de compras geradas sejam vinculadas a um contrato os campos do programa <strong>CC0105</strong> -</strong>Manutenção Item x Fornecedor** deverão estar parametrizados da seguinte forma:</p>
+<ul>
+<li><strong>Contrato de fornecimento</strong> = sim;</li>
+<li><strong>Percentual de compra</strong> = 100%;</li>
+<li><strong>Cotação automática</strong> = sim;</li>
+<li><strong>Condição de pagamento</strong> do item do fornecedor precisa ser igual a do contrato.</li>
+</ul>
+<p>No programa <strong>PL0901</strong> <strong>- Confirmação do planejamento</strong> , na pasta <strong>Parâmetros</strong> o campo <strong>Divide ordens de compras pelos fornecedores</strong> deverá ser marcado.
+O contrato e os itens do contrato deverão estar com o estado de <strong>Ativos</strong> e com a situação de <strong>Emitidos</strong>. Caso o contrato ou os itens do contrato possuam controle de limite de valor, deve existir saldo disponível para relacionar as ordens de compra que serão criadas pelo <strong>Planejamento</strong>.</p>
+<p>Quando gerado as ordens de compra pelo <strong>PL0901</strong> <strong>- Confirmação do planejamento</strong> a narrativa deve ser informada manualmente, o <strong>sistema</strong> não irá buscar a narrativa informada no programa <strong>CD0204 - Implantação Item.</strong></p>
+</body>
+</html>

@@ -1,0 +1,7 @@
+genericcrudoperation
+
+izoom
+
+genericservicebean
+
+genericmodelvo?

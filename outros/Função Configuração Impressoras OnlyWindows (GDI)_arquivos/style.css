@@ -1,0 +1,214 @@
+@font-face {
+	font-family: Arial Narrow;
+}
+@font-face {
+	font-family: Arial Black;
+}
+@page Section1 {size: 612.0pt 792.0pt; margin: 70.85pt 3.0cm 70.85pt 3.0cm; mso-header-margin: 35.4pt; mso-footer-margin: 35.4pt; mso-paper-source: 0; }
+H1 {
+	BORDER-RIGHT: medium none; PADDING-RIGHT: 0cm; BORDER-TOP: medium none; PADDING-LEFT: 0cm; FONT-SIZE: 24pt; PAGE-BREAK-BEFORE: always; PADDING-BOTTOM: 2pt; MARGIN: 48pt 0cm; BORDER-LEFT: medium none; PADDING-TOP: 0cm; BORDER-BOTTOM: windowtext 0.5pt solid; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 1
+}
+H2 {
+	FONT-SIZE: 16pt; MARGIN: 12pt 0cm 6pt; LAYOUT-GRID-MODE: char; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 2
+}
+H3 {
+	FONT-SIZE: 14pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 3
+}
+H4 {
+	FONT-SIZE: 11pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 4
+}
+H5 {
+	FONT-SIZE: 11pt; MARGIN: 0cm 0cm 0pt; COLOR: blue; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 5
+}
+P.MsoHeading7 {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; MARGIN: 0cm 0cm 0pt 18pt; TEXT-INDENT: -18pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-outline-level: 7; mso-fareast-font-family: "Times New Roman"
+}
+LI.MsoHeading7 {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; MARGIN: 0cm 0cm 0pt 18pt; TEXT-INDENT: -18pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-outline-level: 7; mso-fareast-font-family: "Times New Roman"
+}
+DIV.MsoHeading7 {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; MARGIN: 0cm 0cm 0pt 18pt; TEXT-INDENT: -18pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-outline-level: 7; mso-fareast-font-family: "Times New Roman"
+}
+P.MsoHeading9 {
+	FONT-WEIGHT: bold; FONT-SIZE: 24pt; PAGE-BREAK-BEFORE: always; MARGIN: 48pt 0cm; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 9; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+LI.MsoHeading9 {
+	FONT-WEIGHT: bold; FONT-SIZE: 24pt; PAGE-BREAK-BEFORE: always; MARGIN: 48pt 0cm; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 9; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+DIV.MsoHeading9 {
+	FONT-WEIGHT: bold; FONT-SIZE: 24pt; PAGE-BREAK-BEFORE: always; MARGIN: 48pt 0cm; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-outline-level: 9; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+P.MsoToc1 {
+	FONT-WEIGHT: bold; FONT-SIZE: 11pt; MARGIN: 6pt 0cm; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+LI.MsoToc1 {
+	FONT-WEIGHT: bold; FONT-SIZE: 11pt; MARGIN: 6pt 0cm; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+DIV.MsoToc1 {
+	FONT-WEIGHT: bold; FONT-SIZE: 11pt; MARGIN: 6pt 0cm; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+P.MsoToc2 {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 0pt 11.35pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+LI.MsoToc2 {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 0pt 11.35pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+DIV.MsoToc2 {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 0pt 11.35pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+P.MsoHeader {
+	FONT-WEIGHT: bold; FONT-SIZE: 11pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+LI.MsoHeader {
+	FONT-WEIGHT: bold; FONT-SIZE: 11pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+DIV.MsoHeader {
+	FONT-WEIGHT: bold; FONT-SIZE: 11pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+P.MsoTitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 36pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Black"; TEXT-ALIGN: right; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+LI.MsoTitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 36pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Black"; TEXT-ALIGN: right; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+DIV.MsoTitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 36pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Black"; TEXT-ALIGN: right; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+P.MsoBodyText {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+LI.MsoBodyText {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+DIV.MsoBodyText {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+P.MsoSubtitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 18pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; TEXT-ALIGN: right; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+LI.MsoSubtitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 18pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; TEXT-ALIGN: right; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+DIV.MsoSubtitle {
+	FONT-WEIGHT: bold; FONT-SIZE: 18pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; TEXT-ALIGN: right; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"
+}
+P.MsoBlockText {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+LI.MsoBlockText {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+DIV.MsoBlockText {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+A:link {
+	COLOR: blue; TEXT-DECORATION: underline; text-underline: single
+}
+SPAN.MsoHyperlink {
+	COLOR: blue; TEXT-DECORATION: underline; text-underline: single
+}
+A:visited {
+	COLOR: purple; TEXT-DECORATION: underline; text-underline: single
+}
+SPAN.MsoHyperlinkFollowed {
+	COLOR: purple; TEXT-DECORATION: underline; text-underline: single
+}
+STRONG {
+	COLOR: blue
+}
+EM {
+	FONT-WEIGHT: bold; FONT-STYLE: normal
+}
+P.MsoPlainText {
+	FONT-SIZE: 8pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Courier New"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+LI.MsoPlainText {
+	FONT-SIZE: 8pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Courier New"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+DIV.MsoPlainText {
+	FONT-SIZE: 8pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Courier New"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"
+}
+P.textoemblocoincio {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textoemblocoincio
+}
+LI.textoemblocoincio {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textoemblocoincio
+}
+DIV.textoemblocoincio {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textoemblocoincio
+}
+P.textoemblocofim {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textoemblocofim
+}
+LI.textoemblocofim {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textoemblocofim
+}
+DIV.textoemblocofim {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textoemblocofim
+}
+P.ttulotabela {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-style-name: ttulotabela2
+}
+LI.ttulotabela2 {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-style-name: ttulotabela2
+}
+DIV.ttulotabela2 {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; MARGIN: 0cm 0cm 0pt; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-style-name: ttulotabela2
+}
+P.ttulotabela2 {
+	BORDER-RIGHT: medium none; PADDING-RIGHT: 0cm; BORDER-TOP: medium none; PADDING-LEFT: 0cm; FONT-WEIGHT: bold; FONT-SIZE: 10pt; PADDING-BOTTOM: 2pt; MARGIN: 0cm 0cm 0pt; BORDER-LEFT: medium none; PADDING-TOP: 0cm; BORDER-BOTTOM: windowtext 0.5pt solid; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-style-name: ttulotabela
+}
+LI.ttulotabela {
+	BORDER-RIGHT: medium none; PADDING-RIGHT: 0cm; BORDER-TOP: medium none; PADDING-LEFT: 0cm; FONT-WEIGHT: bold; FONT-SIZE: 10pt; PADDING-BOTTOM: 2pt; MARGIN: 0cm 0cm 0pt; BORDER-LEFT: medium none; PADDING-TOP: 0cm; BORDER-BOTTOM: windowtext 0.5pt solid; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-style-name: ttulotabela
+}
+DIV.ttulotabela {
+	BORDER-RIGHT: medium none; PADDING-RIGHT: 0cm; BORDER-TOP: medium none; PADDING-LEFT: 0cm; FONT-WEIGHT: bold; FONT-SIZE: 10pt; PADDING-BOTTOM: 2pt; MARGIN: 0cm 0cm 0pt; BORDER-LEFT: medium none; PADDING-TOP: 0cm; BORDER-BOTTOM: windowtext 0.5pt solid; FONT-FAMILY: "Arial Narrow"; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-bidi-font-family: "Times New Roman"; mso-style-name: ttulotabela
+}
+P.arte {
+	FONT-SIZE: 10pt; MARGIN: 6pt 0cm 12pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: arte
+}
+LI.arte {
+	FONT-SIZE: 10pt; MARGIN: 6pt 0cm 12pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: arte
+}
+DIV.arte {
+	FONT-SIZE: 10pt; MARGIN: 6pt 0cm 12pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: arte
+}
+P.textotabela {
+	FONT-SIZE: 9pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textotabela
+}
+LI.textotabela {
+	FONT-SIZE: 9pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textotabela
+}
+DIV.textotabela {
+	FONT-SIZE: 9pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: textotabela
+}
+P.blocotabela {
+	FONT-SIZE: 9pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: blocotabela
+}
+LI.blocotabela {
+	FONT-SIZE: 9pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: blocotabela
+}
+DIV.blocotabela {
+	FONT-SIZE: 9pt; MARGIN: 0cm 0cm 6pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: blocotabela
+}
+P.linhatabela {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: linhatabela; mso-line-height-alt: 2.0pt
+}
+LI.linhatabela {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: linhatabela; mso-line-height-alt: 2.0pt
+}
+DIV.linhatabela {
+	FONT-SIZE: 10pt; MARGIN: 0cm 0cm 3pt; FONT-FAMILY: Arial; mso-pagination: widow-orphan; mso-fareast-font-family: "Times New Roman"; mso-style-name: linhatabela; mso-line-height-alt: 2.0pt
+}
+SPAN.pseudo-link {
+	COLOR: red; TEXT-DECORATION: underline; text-underline: single; mso-style-name: pseudo-link
+}
+SPAN.fortetabela {
+	FONT-WEIGHT: bold; COLOR: blue; mso-style-name: fortetabela
+}
+SPAN.nfasetabela {
+	FONT-WEIGHT: bold; mso-style-name: nfasetabela
+}
+DIV.Section1 {
+	page: Section1
+}

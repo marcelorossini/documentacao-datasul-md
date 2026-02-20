@@ -1,0 +1,5 @@
+Produto:| Datasul
+---|---
+Versão:| Datasul 11
+Sintoma:| Parametrização de segurança Datasul 11
+Solução:| Segue abaixo os procedimentos a serem realizados para a parâmetrização de segurança no produto Datasul 11 (men\men704aa.p): I. Selecione o Grupo Aplicativo/Módulo/Rotina;II. Selecione a flag do que deseja fazer: Adicionar Grupo Aplicativo/Módulo/Rotina ou remover Grupo Aplicativo/Módulo/Rotina; (essa flag seleciona, irá atribuir ou retirar a seguraça de todo o Grupo Aplicativo/Módulo/Rotina e em cascata tudo que estiver abaixo, conforme a flag selecionada)III. No grid "Programas da Rotina" estarão em vermelho os programas que serão adicionadas ou removidas a autorização conforme a flag selecionado no item II.IV. Selecione os grupos de usuários que deseja adicionar ou retirar a autorização e clique no botão "Confirma Seleção dos Grupos".V. No último grid "Regras Segurança" será apresentada uma pré-visualização de como irá ficar a segurança após a alteração, caso esteja correta clique em "Atualizar" para efetivar a alteração.

@@ -1,0 +1,5 @@
+# Executáveis (repositório de documentação)
+*.exe
+
+# Config local (não versionar)
+visualizar-documentacao.ini

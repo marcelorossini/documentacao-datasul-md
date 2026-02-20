@@ -1,0 +1,4 @@
+## Arquivo: DEFINE VARIABLE statement
+
+
+Faça o download do arquivo: [DEFINE VARIABLE statement.pdf](<attachments/5256625_DEFINE%2BVARIABLE%2Bstatement.pdf>)

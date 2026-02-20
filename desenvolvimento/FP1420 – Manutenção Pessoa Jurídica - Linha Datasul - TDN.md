@@ -1,0 +1,16 @@
+# FP1420 – Manutenção Pessoa Jurídica
+
+**Objetivo** Permitir o complemento do cadastro de pessoa jurídica, informando o tipo de logradouro, o código do município - conforme tabela do IBGE, o endereço da Pessoa Jurídica com 80 posições e a Razão Social Completa com 100 caracteres. Essas informações serão utilizadas na geração das mensagens destinadas ao eSocial, conforme layout **S-1000 – Informações do Empregador/Contribuinte/Órgão Público para o Empregador, S-2300 - Trabalhador Sem Vínculo de Emprego/Estatutário - Início e S-2306 - Trabalhador Sem Vínculo de Emprego/Estatutário - Alteração Contratual para as Instituições de Ensino e Agentes de Integração para os Estagiários.**Descrição** Por meio do botão eSocial, disponibilizado na função Manutenção Pessoa Jurídica (FP1420), informar os dados complementares solicitados.Ao clicar neste botão, será acessada a tela **FP1420A** **– Complemento Pessoa Jurídica**.| **Campo**| **Descrição**| **Validações/Regras**
+---|---|---
+**Tipo Logradouro**|  Código do tipo de logradouro (rua, avenida, entre outros).| Se informado, deve ser um código válido, conforme tabela 20 do eSocial.
+**Município**|  Código do município do endereço do estabelecimento.| Ao abrir o complemento eSocial de uma pessoa jurídica, o campo Cidade é comparado com a tabela de municípios cadastrada no FP0100 (tabela IBGE), encontrando um valor correspondente, o campo do Município no complemento é automaticamente atualizado com o código do município.Caso seja modificado o conteúdo do campo Cidade na tela principal, encontrando valor correspondente na tabela de municípios, e o campo já foi replicado para o complemento, o campo Município será atualizado automaticamente com o código do município.OBS: esta atualização deixa de ocorrer a partir do momento em que houver atualização diretamente no campo Município no complemento eSocial ou o valor correspondente do campo Cidade não é encontrado na tabela de municípios.
+**Endereço eSocial**|  Endereço da pessoa jurídica.
+| Este campo possui 80 posições, para atender o layout do eSocial.Ao incluir uma pessoa jurídica, este campo é automaticamente atualizado com o conteúdo do campo Endereço (localizado na tela principal, pasta Endereço).Caso seja modificado o conteúdo do campo Endereço na tela principal, o campo Endereço eSocial será atualizado automaticamente.Importante: Esta atualização deixa de ocorrer a partir do momento em que houver atualização diretamente no campo Endereço eSocial.
+**Razão Social Completa**|  Campo para informar a razão social completa da pessoa jurídica.Este campo será enviado ao governo como nome completo do estabelecimento empregador; e também como nome completo da instituição de ensino e agente integrador.| Este campo é preenchido automaticamente com o registro do campo 'Nome", da tela FP1420.Poderá ser informado até 100 caracteres.
+
+A tabela de código de municípios encontra-se disponível no site do IBGE: [www.ibge.gov.br](<http://www.ibge.gov.br/>)
+
+O botão do eSocial ficará disponível nesse programa à medida que **pelo menos um estabelecimento da base de dados** estiver parametrizado como Complementos Habilitados para o eSocial (**FP0560**).
+
+
+![](/plugins/servlet/confluence/placeholder/unknown-macro?name=rate&locale=pt_BR&version=2)

@@ -1,0 +1,783 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>html, body { background: #fff; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.6; padding: 24px; max-width: 900px; margin: 0 auto; color: #333; }
+h1 { font-size: 1.75rem; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+h2, h3 { margin-top: 1.25em; }
+img { max-width: 100%; height: auto; }
+code { background: #f4f4f4; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+pre { background: #f4f4f4; padding: 12px; overflow-x: auto; border-radius: 4px; }
+pre code { background: none; padding: 0; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #f5f5f5; }
+a { color: #0066cc; }
+blockquote { border-left: 4px solid #ddd; margin: 0; padding-left: 16px; color: #666; }</style>
+</head>
+<body><p>**
+**</p>
+<p><strong>Documento de BO</strong></p>
+<table>
+<thead>
+<tr>
+<th><strong>Produto:</strong></th>
+<th>Datasul</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ocorrência:</strong></td>
+<td>Documentação de BO</td>
+</tr>
+<tr>
+<td><strong>Nome Físico</strong></td>
+<td><strong>mnbo/bomn165.p</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="objetivo">Objetivo</h2>
+<p>Validação, Manutenção e acesso rápido a tabela “taref-fich-met”.</p>
+<h2 id="funcionamento">Funcionamento</h2>
+<p>A BO irá validar os dados, manutenir a tabela e fazer a leitura dos registros da tabela “taref-fich-met”.</p>
+<p>Na forma padrão, realiza-se a chamada através de um comando RUN.</p>
+<p>A sintaxe para a chamada BO é:</p>
+<p>run mnbo\bomn165.p.</p>
+<p>A execução na forma persistente ...</p>
+<p>A sintaxe para executar a BO em modo persistente é:</p>
+<p>run mnbo\bomn165.p persistent set h-handle.</p>
+<p>A variável denominada h-handle irá receber o “handle” do programa, permitindo o acesso aos “métodos” internos da BO.</p>
+<h2 id="section"></h2>
+<h2 id="tabelas-temporarias">Tabelas Temporárias</h2>
+<p>Nos atributos das tabelas temporárias:</p>
+<table>
+<thead>
+<tr>
+<th><strong>Tabela Temporária</strong></th>
+<th><strong>Descrição</strong></th>
+<th><strong>Entrada/Saída</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>RowObject</strong></td>
+<td>Tabela de comunicação entre Interface e banco de dados da tabela “taref-fich-met”.</td>
+<td>Entrada/Saída</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th><strong>Atributo</strong></th>
+<th><strong>Tipo</strong></th>
+<th><strong>Formato</strong></th>
+<th><strong>Descrição</strong></th>
+<th><strong>Obrigatório</strong></th>
+<th><strong>Evolução</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cd-manut</td>
+<td>Char</td>
+<td>X(8)</td>
+<td>Manutenção</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td>cd-tarefa</td>
+<td>int</td>
+<td>&gt;&gt;&gt;&gt;9</td>
+<td>Tarefa Manutenção</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td>fi-codigo</td>
+<td>Int</td>
+<td>&gt;&gt;&gt;&gt;9</td>
+<td>Ficha Método</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td>char-1</td>
+<td>char</td>
+<td>X(100)</td>
+<td>Livre 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>char-2</td>
+<td>char</td>
+<td>X(100)</td>
+<td>Livre 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>log-1</td>
+<td>Log</td>
+<td>Sim/Não</td>
+<td>Livre 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>log- 2</td>
+<td>Log</td>
+<td>Sim/Não</td>
+<td>Livre 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>int-1</td>
+<td>Int</td>
+<td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+<td>Livre 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>int-2</td>
+<td>Int</td>
+<td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9</td>
+<td>Livre 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>dec-1</td>
+<td>Dec</td>
+<td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+<td>Livre 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>dec-2</td>
+<td>Dec</td>
+<td>-&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;9.9999</td>
+<td>Livre 2</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>data-1</td>
+<td>date</td>
+<td>99/99/9999</td>
+<td>Livre 1</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>data-2</td>
+<td>date</td>
+<td>99/99/9999</td>
+<td>Livre 2</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th><strong>Tabela Temporária</strong></th>
+<th><strong>Descrição</strong></th>
+<th><strong>Entrada/Saída</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>RowErrors</strong></td>
+<td>Contém os erros ocorridos na BO.</td>
+<td>Saída</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th><strong>Atributo</strong></th>
+<th><strong>Tipo</strong></th>
+<th><strong>Formato</strong></th>
+<th><strong>Descrição</strong></th>
+<th><strong>Obrigatório</strong></th>
+<th><strong>Evolução</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>ErrorSequence</em></td>
+<td>integer</td>
+<td>padrão</td>
+<td>Seqüência dos erros</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td><em>ErrorNumber</em></td>
+<td>integer</td>
+<td>padrão</td>
+<td>Número do erro</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td><em>ErrorDescription</em></td>
+<td>char</td>
+<td>padrão</td>
+<td>Descrição do erro</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td><em>ErrorParameters</em></td>
+<td>char</td>
+<td>padrão</td>
+<td>Parâmetros passados para criar mensagem</td>
+<td>Não</td>
+<td></td>
+</tr>
+<tr>
+<td><em>ErrorType</em></td>
+<td>char</td>
+<td>padrão</td>
+<td>Tipo do erro:WARNING: AvisoERROR: Erro</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td><em>ErrorHelp</em></td>
+<td>char</td>
+<td>padrão</td>
+<td>Texto de ajuda do erro</td>
+<td>Sim</td>
+<td></td>
+</tr>
+<tr>
+<td><em>ErrorSubType</em></td>
+<td>char</td>
+<td>padrão</td>
+<td>Sub Tipo da mensagem de erro</td>
+<td>Não</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="metodos">Métodos</h2>
+<p>Quando a API/BO for executada em modo persistente, os seguintes métodos estarão disponíveis para execução:</p>
+<p>**</p>
+<p><strong>Método Básico</strong></p>
+<h3 id="gotokey">goToKey</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run goToKey in h-handle (input <character>, input <integer>, input <integer>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Reposiciona o registro da Ficha de Método da Tarefa da Manutenção Padrão através do código da manutenção padrão, do código da tarefa da manutenção e da Ficha Método.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pcd-manut</strong></td>
+<td>Código da Manutenção Padrão</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pcd-tarefa</strong></td>
+<td>Código da Tarefa da Manutenção Padrão</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pfi-codigo</strong></td>
+<td>Código da Ficha Método</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getkey">getKey</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getKey in h-handle (output <character>, output <integer>, output <integer>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os campos da chave primária da tabela.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pcd-manut</strong></td>
+<td>Código da Manutenção Padrão</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pcd-tarefa</strong></td>
+<td>Código da Tarefa da Manutenção Padrão</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pfi-codigo</strong></td>
+<td>Código da Ficha Método.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getcharfield">getCharField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getCharField in h-handle (input <character>, output <character>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são caracteres.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getdatefield">getDateField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getDateField in h-handle (input <character>, output <date>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são data.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getdecfield">getDecField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getDecField in h-handle (input <character>, output <decimal>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são decimais.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getintfield">getIntField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getIntField in h-handle (input <character>, output <integer>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são inteiros.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getlogfield">getLogField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getLogField in h-handle (input <character>, output <logical>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são Lógicos.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getrawfield">getRawField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getRawField in h-handle (input <character>, output <raw>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são caracteres longos.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getrecidfield">getRecidField</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getRecidField in h-handle (input <character>, output <recid>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna os valores dos campos da tabela que são numéricos e definem uma seqüência única para a tabela dentro do database.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldName</strong></td>
+<td>Nome do campo a ser retornado</td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pFieldValue</strong></td>
+<td>Valor do campo.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="getrowid">getRowid</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run getRowid in h-handle (output <rowid>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Retorna o ROWID do registro corrente da Query que está aberta na BO. Este método não aparece para ser manutenido.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pRowid</strong></td>
+<td>Rowid da tabela.</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>**</p>
+<p><strong>OpenQuery / SetConstraint / LinkTo</strong></p>
+<h3 id="openquerydefault">openQueryDefault</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Nenhum.</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run openQueryDefault in h-handle.</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Busca conjunto de registros da tabela taref-fich-met.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Não Contém</strong></td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>**</p>
+<p><strong>Método Negócio</strong></p>
+<h3 id="validaterecord">validateRecord</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Requisito</strong></th>
+<th>Ter sido executada alguma ação para manutenção do registro da tabela. Esta procedure é executada somente internamente pela BO.</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sintaxe</strong></td>
+<td>run validate in this-procedure (input <character>).</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Descrição</strong></td>
+<td>Valida as ações feitas em cima do registro da tabela corrente da BO. Estas ações podem ser: “CREATE”, “UPDATE” e “DELETE”.</td>
+<td></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>Parâmetros</strong></td>
+<td><strong>Descrição</strong></td>
+</tr>
+<tr>
+<td>**</td>
+<td><strong>pType</strong></td>
+<td>Tipo de ação:“CREATE”“UPDATE”“DELETE”</td>
+</tr>
+<tr>
+<td><strong>Retorno</strong></td>
+<td>A API/BO irá setar o return-value de forma a informar ao programa “chamador” se a execução foi realizada com sucesso ou não. Os valores possíveis para o return-value são: OK (execução correta) e NOK (execução com problemas). Os motivos para a rejeição do movimento de reporte são especificados na temp-table RowErrors.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><img src="/plugins/servlet/confluence/placeholder/unknown-macro?name=rate&amp;locale=pt_BR&amp;version=2" alt="" /></p>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Implementar alterações nos cadastros para atender a geração dos arquivos S-2100 - Cadastramento Inicial do Vínculo, S-2200 – Admissão do Trabalhador, S-2300 – Trabalhador sem Vínculo – Início e S-2205 - Alteração de Dados Cadastrais do Trabalhador, referente a versão 2.1 do layout publicado.
